@@ -1,8 +1,8 @@
 import { useState } from "react";
-import TasksIcon from "../../mainLayout-icons/TasksIcon.jsx";
-import InProgressIcon from "../../mainLayout-icons/InProgressIcon.jsx";
-import CompletedIcon from "../../mainLayout-icons/CompletedIcon.jsx";
-import CreateTaskCard from "../../CreateTaskCard/CreateTaskCard.jsx";
+import TasksIcon from "../../layout/mainLayout-icons/TasksIcon.jsx";
+import InProgressIcon from "../../layout/mainLayout-icons/InProgressIcon.jsx";
+import CompletedIcon from "../../layout/mainLayout-icons/CompletedIcon.jsx";
+import CreateTaskCard from "../../features/CreateTaskCard/CreateTaskCard.jsx";
 
 function HomePage({ onOpenModal }) {
   const cards = [

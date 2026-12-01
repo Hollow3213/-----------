@@ -1,6 +1,6 @@
 import { useState } from "react";
-import Sidebar from "./components/Sidebar.jsx";
-import MainLayout from "./components/MainLayout.jsx";
+import Sidebar from "./components/layout/Sidebar.jsx";
+import MainLayout from "./components/layout/MainLayout.jsx";
 function App() {
   const [activeLink, setActiveLink] = useState("home");
   return (
