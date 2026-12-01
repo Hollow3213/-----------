@@ -4,9 +4,7 @@ import TasksIcon from "./sidebar-icons/TasksIcon.jsx";
 import ProjectsIcon from "./sidebar-icons/ProjectsIcon.jsx";
 import CalendarIcon from "./sidebar-icons/CalendarIcon.jsx";
 import StatsIcon from "./sidebar-icons/StatsIcon.jsx";
-function Sidebar() {
-  const [activeLink, setActiveLink] = useState("home");
-
+function Sidebar({ activeLink, setActiveLink }) {
   const [isSidebarCollapsed, setIsSidebarCollapsed] = useState(false);
 
   const links = [
