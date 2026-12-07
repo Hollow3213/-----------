@@ -65,7 +65,7 @@
     background-color: var(--color-card-hover);
     border-radius: 30px;
     padding: 15px;
-    border: 1px solid var(--color-text-muted);
+    border: 1px solid var(--color-control-border);
     @include mixins.flex-column;
 
     &-grid {
@@ -94,7 +94,7 @@
     }
 
     &-input {
-      border: 2px solid var(--color-text-muted);
+      border: 2px solid var(--color-control-border);
       border-radius: 10px;
       width: 100%;
       padding: 3px;
@@ -131,7 +131,7 @@
       resize: none;
       width: 100%;
       height: 200px;
-      border: 2px solid var(--color-text-muted);
+      border: 2px solid var(--color-control-border);
       border-radius: 10px;
       padding: 3px;
       color: var(--color-text-secondary);
@@ -193,7 +193,7 @@
     &-select {
       width: 100%;
       padding: 5px;
-      border: 2px solid var(--color-text-muted);
+      border: 2px solid var(--color-control-border);
       border-radius: 10px;
       font-family: var(--font-primary);
       font-size: 16px;

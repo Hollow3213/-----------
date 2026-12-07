@@ -112,11 +112,8 @@
     }
 
     &:active {
-      background-color: color-mix(
-        in srgb,
-        var(--color-text-muted) 30%,
-        transparent
-      );
+      background-color: var(--color-hover-bg);
+      border-radius: 5px;
     }
   }
 
@@ -164,21 +161,13 @@
     @include mixins.hover;
 
     &_active {
-      background-color: color-mix(
-        in srgb,
-        var(--color-text-muted) 30%,
-        transparent
-      );
+      background-color: var(--color-hover-bg);
       color: var(--color-accent);
       border-left-color: var(--color-purple);
     }
 
     &:active {
-      background-color: color-mix(
-        in srgb,
-        var(--color-text-muted) 30%,
-        transparent
-      );
+      background-color: var(--color-hover-bg);
     }
 
     @include mixins.focus-outline;

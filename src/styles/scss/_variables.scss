@@ -14,6 +14,7 @@
   /* Акцент */
   --color-accent: #3b82ff;
   --color-accent-hover: #2563eb;
+  --color-hover-bg: color-mix(in srgb, #6b7280 30%, transparent);
 
   /* Логотип / дополнительные акценты */
   --color-purple: #6366f1;
@@ -27,9 +28,16 @@
   --color-success: #22c55e;
   --color-warning: #f59e0b;
   --color-danger: #ef4444;
+  --color-control-muted: #6b7280;
 
   /* Границы */
   --color-border: rgba(42, 47, 56, 0.5);
+  --color-button-border: #6b7280;
+  --color-card-accent-bg: color-mix(
+    in srgb,
+    var(--color-purple) 30%,
+    transparent
+  );
 
   /* Шрифты */
   --font-primary: "Inter", sans-serif;

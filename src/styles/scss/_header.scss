@@ -53,10 +53,10 @@
   &__search-input {
     background-color: color-mix(
       in srgb,
-      var(--color-text-muted) 30%,
+      var(--color-control-muted) 30%,
       transparent
     );
-    border: 2px solid var(--color-text-muted);
+    border: 2px solid var(--color-control-muted);
     color: var(--color-text-primary);
     padding: 5px 5px;
     border-radius: 8px;
@@ -80,7 +80,7 @@
     height: 28px;
     padding: 3px;
     border-radius: 20px;
-    background-color: var(--color-text-muted);
+    background-color: var(--color-control-muted);
     cursor: pointer;
     @include mixins.transition(background-color);
   }
